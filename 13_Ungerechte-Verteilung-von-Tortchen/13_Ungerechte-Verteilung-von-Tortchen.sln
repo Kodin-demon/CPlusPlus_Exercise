@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35004.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "13_Ungerechte-Verteilung-von-Tortchen", "13_Ungerechte-Verteilung-von-Tortchen.vcxproj", "{80E0125C-B14C-4367-8996-52FD7FA97503}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Debug|x64.ActiveCfg = Debug|x64
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Debug|x64.Build.0 = Debug|x64
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Debug|x86.ActiveCfg = Debug|Win32
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Debug|x86.Build.0 = Debug|Win32
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Release|x64.ActiveCfg = Release|x64
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Release|x64.Build.0 = Release|x64
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Release|x86.ActiveCfg = Release|Win32
+		{80E0125C-B14C-4367-8996-52FD7FA97503}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDE58942-318D-44C1-B96F-08D2050BC0A5}
+	EndGlobalSection
+EndGlobal
